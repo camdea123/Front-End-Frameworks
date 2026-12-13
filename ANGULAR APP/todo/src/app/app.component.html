@@ -1,0 +1,19 @@
+<div class="container">
+
+  <h1>Angular App</h1>
+
+  <label>TEST</label>
+
+  <input 
+  type="text" 
+  [(ngModel)]="message" 
+  placeholder="Enter a message"
+  />
+
+  <button (click)="updateMessage()">
+    Update Message
+  </button>
+
+  <h2>{{ displayMessage }}</h2>
+
+</div>
